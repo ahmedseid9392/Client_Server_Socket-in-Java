@@ -1,0 +1,37 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "EmployeeClient",
+            "request": "launch",
+            "mainClass": "EmployeeClient",
+            "projectName": "employee-management-system_5d3c1367"
+        },
+        {
+            "type": "java",
+            "name": "EmployeeServer",
+            "request": "launch",
+            "mainClass": "EmployeeServer",
+            "projectName": "employee-management-system_5d3c1367"
+        },
+        {
+            "type": "java",
+            "name": "Run Employee Server",
+            "request": "launch",
+            "mainClass": "EmployeeServer",
+            "projectName": "employee-management-system",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Run Employee Client",
+            "request": "launch",
+            "mainClass": "EmployeeClient",
+            "projectName": "employee-management-system",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
